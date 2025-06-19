@@ -3,7 +3,11 @@ This page is about how the infrastructure is set for the summer school.
 # Todos
 - [ ] Are we using VISA?
 - [ ] Can we have the DMSC (summer school) environment?
-- [ ] Accounts for students to VISA and Scicat
+- [ ] Accounts for students to User Office, VISA and Scicat <br>
+      [25.06.19]<br>
+       Creating user account on the user-office doesn't seem to be enough to have an account to the VISA.<br>
+       Also for scicat (staging was accessible with the external ID)
+
 - [ ] Uploading simulation data -> Where? Can you have `simulated` dataset maybe...? or should it be considered raw data some how...?
 - [ ] Uploading derived data -> Where?
 
