@@ -44,6 +44,8 @@ For other exercises, to upload derived dataset, we can use CopyTransfer as the p
 ### Directory Structure
 
 We did not automate the creation of directory or cloning the material.<br>
+Therefore students will instructed to do this by themselves with the temporary `write` access to the `derived` folder.<br>
+And they can freely create files and edit the files under their own directory.<br>
 - [ ] This will be a part of the introductory course.<br>
 <details>
 <summary> Why Not Automate This? </summary>
