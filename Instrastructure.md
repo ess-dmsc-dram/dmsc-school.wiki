@@ -1,6 +1,18 @@
 This page is about how the infrastructure is set for the summer school.
 
 > Empty ticker means not implemented yet. Should be connected to the issue or jira ticket.
+## Check List
+All the listed task should be done before every school.<br>
+It should be done a couple of weeks in advance to the school.<br>
+
+- [ ] Create a Proposal for the school.
+- [ ] Test the script to create the directory for each student.
+- [ ] Test all the notebooks in a VISA instance under the proposal ID.
+### To All Students
+- [ ] Send invitation to the User Office and ask them to create an ESS account.
+### Per Student
+- [ ] Add the student to the Proposal.
+- [ ] Instruct the student to clone the material/make the directory for the dataset.
 
 ## Hardware Requirement
 
@@ -17,27 +29,40 @@ Students can be invited to ESS User Office and create their ess account from ORC
 > ESS account is not strongly bound with ORCID ID once it's created.
 
 ## Environment Setting
+
 - [ ] DMSC summer school conda environment [#126](https://github.com/ess-dmsc-dram/dmsc-school/issues/127) with all requirements installed from [requirements.txt](https://github.com/ess-dmsc-dram/dmsc-school/blob/main/requirements.txt)
 
+## File Storage and Scicat
 
+SFTP file transfer is avilable (stfp.esss.dk). <br>
+- [ ] SFTP file transfer is only a part of the scicat exercise. <br>
+For other exercises, to upload derived dataset, we can use CopyTransfer as the proposal directory will be mounted on each students instance.<br>
 
+- [ ] We need to specify the location of the file from perspective of `scicat backend` when uploading the dataset and this is hardcoded in the widget helper. [#128](https://github.com/ess-dmsc-dram/dmsc-school/issues/128)
 
-- [ ] SFTP file transfer(sftp.esss.dk) again? or can we mount specific proposal folder (with the whole path) to the VISA instance...? so that we can simply copy files to the location and do not worry about the path and everything...<br>
-  *We will use copy in VISA and SFTP is also available
+### Directory Structure
 
-    - [ ] Having to have to know where the files goes in the storage (permanent file path) is too delicate...
-          (But for summer school it could be hard-coded by us...)
-    - [ ] Uploading simulation data -> Where? Can you have `simulated` dataset maybe...? or should it be considered raw data some how...?
-           We'll just use `derived` folder...
-    - [ ] Uploading derived data -> Where?<br> 
-          We will have `/proposal_id/derived/USER_ID/` folders.<br>
-          They will not have `scratch` since it's only for DMSC accounts.
-      *data will be stored in `/ess/scicat/` instead of `/ess/data` at some point... it'll not affect this year's summer school.
-      *Instructors should be able to set up the derived data folder structure for students. - https://github.com/ess-dmsc-dram/dmsc-school/issues/126
+We did not automate the creation of directory or cloning the material.<br>
+- [ ] This will be a part of the introductory course.<br>
+<details>
+<summary> Why Not Automate This? </summary>
+We decided not to automate this since it takes too much time and effort to maintain such pipeline.<br>
+But it may be automated later if this kind of workshop happens more often and this step becomes a problem.<br>
+</details>
 
-- [ ] How to deploy/update notebook in the VISA instance<br>
-      Maybe copy under each students derived folder...?<br> (when we do #126)
-      Or populate home directory with certain notebooks...? (when instance is created)
-      **We'll just git clone it when we set up the derived folder.**
-
-- We need conda environment for the summer school. https://github.com/ess-dmsc-dram/dmsc-school/issues/127
+```
+PROPOSAL_DIR
+└── derived
+    ├── STUDENT1-DMSC-SCHOOL
+    │   ├── 1-python
+    │   ├── ...
+    │   └── data/
+    │       ├── simulation_data.nxs
+    │       └── reduced_data
+    └── STUDENT2-DMSC-SCHOOL
+        ├── 1-python/
+        ├── ...
+        └── data/
+            ├── simulation_data.nxs
+            └── reduced_data
+```
