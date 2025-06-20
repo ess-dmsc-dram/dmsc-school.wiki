@@ -2,7 +2,7 @@ This page is about how the infrastructure is set for the summer school.
 
 # QnA
 - How much computing resource: 16G Mem 4 Cpus per instance, up to 20 students.
-- Are we using VISA? - Yes
+- Are we using VISA? - Yes (visa.ess.eu - hopefully before ICNS, old one also works)
 - Can we have the DMSC (summer school) environment?
 - We can make a new instrument on the system. - https://jira.ess.eu/plugins/servlet/desk/portal/56/DST-151
 - [ ] Accounts for students to User Office, VISA and Scicat <br>
