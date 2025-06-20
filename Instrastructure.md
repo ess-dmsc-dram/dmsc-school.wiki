@@ -13,6 +13,7 @@ It should be done a couple of weeks in advance to the school.<br>
 ### Per Student
 - [ ] Add the student to the Proposal.
 - [ ] Instruct the student to clone the material/make the directory for the dataset.
+    - [ ] They should temporarily have `write` access to the `derived` folder for this.
 
 ## Hardware Requirement
 
