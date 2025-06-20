@@ -1,16 +1,25 @@
 This page is about how the infrastructure is set for the summer school.
 
-# QnA
-- How much computing resource: 16G Mem 4 Cpus per instance, up to 20 students.
-- Are we using VISA? - Yes (visa.ess.eu - hopefully before ICNS, old one also works)
-- Can we have the DMSC (summer school) environment?
-- We can make a new instrument on the system. - https://jira.ess.eu/plugins/servlet/desk/portal/56/DST-151
-- [ ] Accounts for students to User Office, VISA and Scicat <br>
-      [25.06.19]<br>
-       Creating user account on the user-office doesn't seem to be enough to have an account to the VISA.<br>
-       Also for scicat (staging was accessible with the external ID)<br>
-     *Once their accounts are added to a certain proposal ID, and then they can log into the VISA.<br>
-     *OrcID is only used for creating account, not for the rest.
+> Empty ticker means not implemented yet. Should be connected to the issue or jira ticket.
+
+## Hardware Requirement
+
+| Platform | Memory | Cores | Number of Instances |
+| -------- | ------ | ----- | ------------------- |
+| VISA(visa.ess.eu) | 16 GB | 4 | 20 students + 1~3 teachers |
+
+## Student Accounts
+
+Students can be invited to ESS User Office and create their ess account from ORCID ID.
+- [ ] They should be added to a proposal under `workshop` instrument. ([DST ticket #151](https://jira.ess.eu/plugins/servlet/desk/portal/56/DST-151))
+- [ ] Once they are added to a proposal the students can log into the VISA.
+
+> ESS account is not strongly bound with ORCID ID once it's created.
+
+## Environment Setting
+- [ ] DMSC summer school conda environment [#126](https://github.com/ess-dmsc-dram/dmsc-school/issues/127) with all requirements installed from [requirements.txt](https://github.com/ess-dmsc-dram/dmsc-school/blob/main/requirements.txt)
+
+
 
 
 - [ ] SFTP file transfer(sftp.esss.dk) again? or can we mount specific proposal folder (with the whole path) to the VISA instance...? so that we can simply copy files to the location and do not worry about the path and everything...<br>
