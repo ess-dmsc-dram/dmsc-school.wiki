@@ -19,7 +19,8 @@ This page is about how the infrastructure is set for the summer school.
     - [ ] Having to have to know where the files goes in the storage (permanent file path) is too delicate...
           (But for summer school it could be hard-coded by us...)
     - [ ] Uploading simulation data -> Where? Can you have `simulated` dataset maybe...? or should it be considered raw data some how...?
-    - [ ] Uploading derived data -> Where?<br>
+           We'll just use `derived` folder...
+    - [ ] Uploading derived data -> Where?<br> 
           We will have `/proposal_id/derived/USER_ID/` folders.<br>
           They will not have `scratch` since it's only for DMSC accounts.
       *Instructors should be able to set up the derived data folder structure for students. - https://github.com/ess-dmsc-dram/dmsc-school/issues/126
