@@ -14,3 +14,6 @@ This page is about how the infrastructure is set for the summer school.
     - [ ] Uploading simulation data -> Where? Can you have `simulated` dataset maybe...? or should it be considered raw data some how...?
     - [ ] Uploading derived data -> Where?
 
+- [ ] How to deploy/update notebook in the VISA instance
+
+
