@@ -26,6 +26,8 @@ This page is about how the infrastructure is set for the summer school.
       *data will be stored in `/ess/scicat/` instead of `/ess/data` at some point... it'll not affect this year's summer school.
       *Instructors should be able to set up the derived data folder structure for students. - https://github.com/ess-dmsc-dram/dmsc-school/issues/126
 
-- [ ] How to deploy/update notebook in the VISA instance
+- [ ] How to deploy/update notebook in the VISA instance<br>
+      Maybe copy under each students derived folder...?<br> (when we do #126)
+      Or populate home directory with certain notebooks...? (when instance is created)
 
 
