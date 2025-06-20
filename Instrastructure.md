@@ -14,14 +14,15 @@ This page is about how the infrastructure is set for the summer school.
 
 
 - [ ] SFTP file transfer(sftp.esss.dk) again? or can we mount specific proposal folder (with the whole path) to the VISA instance...? so that we can simply copy files to the location and do not worry about the path and everything...<br>
-   
+  *We will use copy in VISA and SFTP is also available
+
     - [ ] Having to have to know where the files goes in the storage (permanent file path) is too delicate...
           (But for summer school it could be hard-coded by us...)
     - [ ] Uploading simulation data -> Where? Can you have `simulated` dataset maybe...? or should it be considered raw data some how...?
     - [ ] Uploading derived data -> Where?<br>
           We will have `/proposal_id/derived/USER_ID/` folders.<br>
           They will not have `scratch` since it's only for DMSC accounts.
-      *Instructors should be able to set up the derived data folder structure for students.
+      *Instructors should be able to set up the derived data folder structure for students. - https://github.com/ess-dmsc-dram/dmsc-school/issues/126
 
 - [ ] How to deploy/update notebook in the VISA instance
 
