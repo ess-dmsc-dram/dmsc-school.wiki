@@ -13,7 +13,8 @@ This page is about how the infrastructure is set for the summer school.
      *OrcID is only used for creating account, not for the rest.
 
 
-- [ ] SFTP file transfer again? or can we mount specific proposal folder (with the whole path) to the VISA instance...? so that we can simply copy files to the location and do not worry about the path and everything...<br>
+- [ ] SFTP file transfer(sftp.esss.dk) again? or can we mount specific proposal folder (with the whole path) to the VISA instance...? so that we can simply copy files to the location and do not worry about the path and everything...<br>
+   
     - [ ] Having to have to know where the files goes in the storage (permanent file path) is too delicate...
           (But for summer school it could be hard-coded by us...)
     - [ ] Uploading simulation data -> Where? Can you have `simulated` dataset maybe...? or should it be considered raw data some how...?
