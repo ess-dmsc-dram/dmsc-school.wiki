@@ -30,4 +30,4 @@ This page is about how the infrastructure is set for the summer school.
       Maybe copy under each students derived folder...?<br> (when we do #126)
       Or populate home directory with certain notebooks...? (when instance is created)
 
-
+- We need conda environment for the summer school. https://github.com/ess-dmsc-dram/dmsc-school/issues/127
