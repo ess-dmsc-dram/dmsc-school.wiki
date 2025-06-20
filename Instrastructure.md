@@ -29,5 +29,6 @@ This page is about how the infrastructure is set for the summer school.
 - [ ] How to deploy/update notebook in the VISA instance<br>
       Maybe copy under each students derived folder...?<br> (when we do #126)
       Or populate home directory with certain notebooks...? (when instance is created)
+      **We'll just git clone it when we set up the derived folder.**
 
 - We need conda environment for the summer school. https://github.com/ess-dmsc-dram/dmsc-school/issues/127
