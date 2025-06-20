@@ -19,7 +19,7 @@ It should be done a couple of weeks in advance to the school.<br>
 
 | Platform | Memory | Cores | Number of Instances |
 | -------- | ------ | ----- | ------------------- |
-| VISA(visa.ess.eu) | 16 GB | 4 | 20 students + 1~3 teachers |
+| [VISA](visa.ess.eu) | 16 GB | 4 | 20 students + 1~3 teachers |
 
 ## Student Accounts
 
