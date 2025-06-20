@@ -23,6 +23,7 @@ This page is about how the infrastructure is set for the summer school.
     - [ ] Uploading derived data -> Where?<br> 
           We will have `/proposal_id/derived/USER_ID/` folders.<br>
           They will not have `scratch` since it's only for DMSC accounts.
+      *data will be stored in `/ess/scicat/` instead of `/ess/data` at some point... it'll not affect this year's summer school.
       *Instructors should be able to set up the derived data folder structure for students. - https://github.com/ess-dmsc-dram/dmsc-school/issues/126
 
 - [ ] How to deploy/update notebook in the VISA instance
