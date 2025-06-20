@@ -21,6 +21,7 @@ This page is about how the infrastructure is set for the summer school.
     - [ ] Uploading derived data -> Where?<br>
           We will have `/proposal_id/derived/USER_ID/` folders.<br>
           They will not have `scratch` since it's only for DMSC accounts.
+      *Instructors should be able to set up the derived data folder structure for students.
 
 - [ ] How to deploy/update notebook in the VISA instance
 
