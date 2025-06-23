@@ -35,9 +35,9 @@ Students can be invited to ESS User Office and create their ess account from ORC
 
 ## File Storage and Scicat
 
-SFTP file transfer is avilable (stfp.esss.dk). <br>
-- [ ] SFTP file transfer is only a part of the scicat exercise. <br>
-For other exercises, to upload derived dataset, we can use CopyTransfer as the proposal directory will be mounted on each students instance.<br>
+Since the `derived` folder is accessible in `VISA` instances we will simply copy over the file when uploading the dataset to `scicat`.<br>
+SFTP file transfer is avilable (stfp.esss.dk) but we are not using it in the school since it requires setting up `ssh` and is complicated to use.<br>
+And we decided to skip it in the `scicat` lesson as well.<br>
 
 - [ ] We need to specify the location of the file from perspective of `scicat backend` when uploading the dataset and this is hardcoded in the widget helper. [#128](https://github.com/ess-dmsc-dram/dmsc-school/issues/128)
 
