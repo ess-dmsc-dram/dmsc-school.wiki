@@ -44,7 +44,7 @@ And we decided to skip it in the `scicat` lesson as well.<br>
 ### Directory Structure
 
 We did not automate the creation of directory or cloning the material.<br>
-Therefore students will instructed to do this by themselves with the temporary `write` access to the `derived` folder.<br>
+Therefore students will be instructed to do this by themselves with the temporary `write` access to the `derived` folder.<br>
 And they can freely create files and edit the files under their own directory.<br>
 - [ ] This will be a part of the introductory course.<br>
 <details>
@@ -53,18 +53,29 @@ We decided not to automate this since it takes too much time and effort to maint
 But it may be automated later if this kind of workshop happens more often and this step becomes a problem.<br>
 </details>
 
+> workspace: cloned local repository of each student
+
+Each course(simulation, reduction and analysis) export its result as a relevant file format under each corresponding directory like below.<br>
+And students can move or copy these files under `data` directory in their own workspace for uploading scicat.<br>
+*Then scicat may copy this file to permanent read-only space*<br>
+In this way, we prevent accidentally overwriting the file.
+
 ```
 PROPOSAL_DIR
 └── derived
     ├── STUDENT1-DMSC-SCHOOL
     │   ├── 1-python
     │   ├── ...
+    │   ├── 3-mcstas/
+    │   │   └── simulation_data.nxs
     │   └── data/
     │       ├── simulation_data.nxs
     │       └── reduced_data
     └── STUDENT2-DMSC-SCHOOL
         ├── 1-python/
         ├── ...
+        ├── 3-mcstas/
+        │   └── simulation_data.nxs
         └── data/
             ├── simulation_data.nxs
             └── reduced_data
