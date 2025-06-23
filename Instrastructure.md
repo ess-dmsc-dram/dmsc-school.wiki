@@ -68,6 +68,7 @@ PROPOSAL_DIR
     │   ├── ...
     │   ├── 3-mcstas/
     │   │   └── simulation_data.nxs
+    │   ├── ...
     │   └── data/
     │       ├── simulation_data.nxs
     │       └── reduced_data
@@ -76,6 +77,7 @@ PROPOSAL_DIR
         ├── ...
         ├── 3-mcstas/
         │   └── simulation_data.nxs
+        ├── ...
         └── data/
             ├── simulation_data.nxs
             └── reduced_data
