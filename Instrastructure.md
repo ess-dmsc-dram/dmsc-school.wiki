@@ -5,7 +5,8 @@ This page is about how the infrastructure is set for the summer school.
 All the listed task should be done before every school.<br>
 It should be done a couple of weeks in advance to the school.<br>
 
-- [ ] Create a Proposal for the school.
+- [ ] Create a `Call` (ask SIMS team) for workshops this year.
+- [ ] Create a Proposal for the school under the `Call` using instrument `WORKSHOP`.
 - [ ] Test the script to create the directory for each student.
 - [ ] Test all the notebooks in a VISA instance under the proposal ID.
 ### To All Students
