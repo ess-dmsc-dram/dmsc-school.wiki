@@ -7,14 +7,12 @@ It should be done a couple of weeks in advance to the school.<br>
 
 - [ ] Create a `Call` (ask SIMS team) for workshops this year.
 - [ ] Create a Proposal for the school under the `Call` using instrument `WORKSHOP`.
-      - [ ] Invite all students as `CoProposers`.
-      - [ ] Ask SIMS team to approve the proposal. (This will allow students to use VISA)
+  - [ ] Invite all students as `CoProposers`.<br>(It will send invitation to the User Office and ask them to create an ESS account.)
+  - [ ] Ask SIMS team to approve the proposal.<br>(It will allow students to use VISA)
 - [ ] Test the script to create the directory for each student.
 - [ ] Test all the notebooks in a VISA instance under the proposal ID.
-### To All Students
-- [ ] Send invitation to the User Office and ask them to create an ESS account.
+
 ### Per Student
-- [ ] Add the student to the Proposal.
 - [ ] Instruct the student to clone the material/make the directory for the dataset.
     - [ ] They should temporarily have `write` access to the `derived` folder for this.
 
