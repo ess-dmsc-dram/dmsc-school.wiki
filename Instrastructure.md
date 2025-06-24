@@ -7,8 +7,8 @@ It should be done a couple of weeks in advance to the school.<br>
 
 - [ ] Create a `Call` (ask SIMS team) for workshops this year.
 - [ ] Create a Proposal for the school under the `Call` using instrument `WORKSHOP`.
-  - [ ] Invite all students as `CoProposers`.<br>(It will send invitation to the User Office and ask them to create an ESS account.)
   - [ ] Ask SIMS team to approve the proposal.<br>(It will allow students to use VISA)
+  - [ ] Invite all students as `CoProposers`.<br>(It will send invitation to the User Office and ask them to create an ESS account.)
 - [ ] Test the script to create the directory for each student.
 - [ ] Test all the notebooks in a VISA instance under the proposal ID.
 
