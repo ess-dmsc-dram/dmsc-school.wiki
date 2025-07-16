@@ -11,6 +11,7 @@ It should be done a couple of weeks in advance to the school.<br>
   - [ ] Invite all students as `CoProposers`.<br>(It will send invitation to the User Office and ask them to create an ESS account.)
 - [ ] Test the script to create the directory for each student.
 - [ ] Test all the notebooks in a VISA instance under the proposal ID.
+- [ ] Students should have `write` access to the `upload` folder so that `scitacean` can copy the uploaded files there (with UUID as a prefixed subdirectory).
 
 ### Per Student
 - [ ] Instruct the student to clone the material/make the directory for the dataset.
@@ -63,9 +64,14 @@ In this way, we prevent accidentally overwriting the file.
 
 ```
 PROPOSAL_DIR
-└── derived
+├── upload/
+|   ├── uuid-1/uploaded_reduced_data.hdf
+|   ├── uuid-2/uploaded_reduced_data.txt
+│   ├── ...
+|   └── uuid-3/uploaded_reduced_data.csv
+└── derived/
     ├── STUDENT1-DMSC-SCHOOL
-    │   ├── 1-python
+    │   ├── 1-python/
     │   ├── ...
     │   ├── 3-mcstas/
     │   │   └── simulation_data.nxs
