@@ -4,6 +4,14 @@
 | PDF | [BeforeArrival-DMSCSummerSchool.pdf](https://github.com/user-attachments/files/21944932/BeforeArrival-DMSCSummerSchool.pdf) |
 | Slide | [BeforeArrival-DMSCSummerSchool.pptx](https://github.com/user-attachments/files/21944933/BeforeArrival-DMSCSummerSchool.pptx) |
 
+## Setting up VISA
+
+Clone repo, Adjusting Jupyter Lab settings, Making a Symlink and back up slide for local environment
+|   |   |
+| - | - |
+| PDF | [DMSCSummerSchool-Environment.pdf](https://github.com/user-attachments/files/21958735/DMSCSummerSchool-Environment.pdf) |
+| Slide | [DMSCSummerSchool-Environment.pptx](https://github.com/user-attachments/files/21958736/DMSCSummerSchool-Environment.pptx) |
+
 ## Email Template
 
 ```
