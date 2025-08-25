@@ -1,4 +1,7 @@
 ## ESS Account (Uesr Office Invitation) Instruction
+
+> Apparently Inkind Collaborator's ESS account can't be used for user-office software. ☹️... We have to ask them to create a new one with **the email that is `NOT` associated with `ESS account`**.
+
 |   |   |
 | - | - |
 | PDF | [BeforeArrival-DMSCSummerSchool.pdf](https://github.com/user-attachments/files/21944932/BeforeArrival-DMSCSummerSchool.pdf) |
