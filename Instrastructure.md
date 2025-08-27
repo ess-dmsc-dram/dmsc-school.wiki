@@ -14,6 +14,9 @@ It should be done a couple of weeks in advance to the school.<br>
 - [ ] Students should have `write` access to the `upload` folder so that `scitacean` can copy the uploaded files there (with UUID as a prefixed subdirectory).
 
 ### Per Student
+- [ ] Create ESS account and Join the proposal.<br>
+      **Synchronization between ESS account and DMSC LDAP happens ONLY when the scientific user JOINs the proposal,
+        not when the account is created.**
 - [ ] Instruct the student to clone the material/make the directory for the dataset.
     - [ ] They should temporarily have `write` access to the `derived` folder for this.
 
