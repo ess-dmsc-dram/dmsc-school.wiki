@@ -15,8 +15,9 @@ It should be done a couple of weeks in advance to the school.<br>
 
 ### Per Student
 - [ ] Create ESS account and Join the proposal.<br>
+      **It is very important that students do this before they arrive.**<br>
       **Synchronization between ESS account and DMSC LDAP happens ONLY when the scientific user JOINs the proposal,
-        not when the account is created.**
+        not when the account is created. And the sync happens only once an hour.**
 - [ ] Instruct the student to clone the material/make the directory for the dataset.
     - [ ] They should temporarily have `write` access to the `derived` folder for this.
 
