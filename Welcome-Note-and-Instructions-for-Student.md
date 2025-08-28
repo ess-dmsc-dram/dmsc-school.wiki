@@ -18,7 +18,9 @@ Clone repo, Adjusting Jupyter Lab settings, Making a Symlink and back up slide f
 ## Before leaving VISA
 
 ```bash
-# Zip the file
+# Zip the file, assuming 
+# - You are at home directory
+# - There is a soft link `workbook` that is linked to the local repository under proposal directory
 tar -zcvf dmsc-school-workbook.tar.gz workbook/*  # without `*`, it will fail since `workbook` is a soft link.
 ```
 
