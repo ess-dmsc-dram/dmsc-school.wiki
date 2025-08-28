@@ -15,6 +15,15 @@ Clone repo, Adjusting Jupyter Lab settings, Making a Symlink and back up slide f
 | PDF | [DMSCSummerSchool-Environment.pdf](https://github.com/user-attachments/files/21958735/DMSCSummerSchool-Environment.pdf) |
 | Slide | [DMSCSummerSchool-Environment.pptx](https://github.com/user-attachments/files/21958736/DMSCSummerSchool-Environment.pptx) |
 
+## Before leaving VISA
+
+```bash
+# Zip the file
+tar -zcvf dmsc-school-workbook.tar.gz workbook/*  # without `*`, it will fail since `workbook` is a soft link.
+```
+
+After making a tar file, you can download the `dmsc-school-workbook.tar.gz` file from the jupyter file browser.
+
 ## Email Template
 
 ```
