@@ -15,6 +15,13 @@ Clone repo, Adjusting Jupyter Lab settings, Making a Symlink and back up slide f
 | PDF | [DMSCSummerSchool-Environment.pdf](https://github.com/user-attachments/files/21958735/DMSCSummerSchool-Environment.pdf) |
 | Slide | [DMSCSummerSchool-Environment.pptx](https://github.com/user-attachments/files/21958736/DMSCSummerSchool-Environment.pptx) |
 
+## Scicat Widget
+|   |   |
+| - | - |
+| PDF | [ScicatExerciseGuide.pdf](https://github.com/user-attachments/files/22044481/ScicatExerciseGuide.pdf) |
+| Slide | [ScicatExerciseGuide.pptx](https://github.com/user-attachments/files/22044482/ScicatExerciseGuide.pptx) |
+
+
 ## Before leaving VISA
 
 ```bash
