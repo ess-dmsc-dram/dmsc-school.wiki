@@ -58,7 +58,7 @@ It should be done a couple of weeks in advance to the school.<br>
       </details>
 
 #### Before Leave
-- [ ] Students should zip the workbook (excluding too large files)
+- [ ] Students should zip the workbook (excluding too large files) and download them using the file browser interface.
   ```bash
   cd  # At home, where the soft link to the local repository exists
   zip -r dmsc-school-workbook.zip workbook/
