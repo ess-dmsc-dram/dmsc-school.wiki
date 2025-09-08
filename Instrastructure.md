@@ -14,18 +14,63 @@ It should be done a couple of weeks in advance to the school.<br>
 - [ ] Students should have `write` access to the `upload` folder so that `scitacean` can copy the uploaded files there (with UUID as a prefixed subdirectory).
 
 ### Per Student
+#### Before Arrival
 - [ ] Create ESS account and Join the proposal.<br>
       **It is very important that students do this before they arrive.**<br>
       **Synchronization between ESS account and DMSC LDAP happens ONLY when the scientific user JOINs the proposal,
         not when the account is created. And the sync happens only once an hour.**
+#### At the beginning (or before arrival)
 - [ ] Instruct the student to clone the material/make the directory for the dataset.
     - [ ] They should temporarily have `write` access to the `derived` folder for this.
+      
+      In 2025, we wrote this script for students so that they can simply execute the bash script that clone the workbook repo with the right name (including their user ID) and make a soft link in their home folder.
+      ```bash
+      source /PATH/TO/THE/PROPOSAL/DIRECTORY/derived/tools/initialize_visa.sh
+      ```
+      <details>
+      <summary>Full Script (Some values are not filled)</summary>
+
+            export PROPOSAL_DIR=/PATH/TO/THE/PROPOSAL/DIRECTORY/derived
+            export WORKBOOK_DIR_NAME=${USER}-workbook
+            export WORKBOOK_DIR=${PROPOSAL_DIR}/${WORKBOOK_DIR_NAME}
+            export http_proxy=PROXY_ADDRESS
+            export https_proxy=PROXY_ADDRESS
+            export WORKBOOK_REPO="https://github.com/ess-dmsc-dram/dmsc-school-notebooks.git"
+
+            if [ ! -d "${WORKBOOK_DIR}" ]; then
+                echo "Workbook ${WORKBOOK_REPO} is not cloned yet.";
+                echo "Cloning workbook...";
+                cd ${PROPOSAL_DIR};
+                git clone ${WORKBOOK_REPO} ${WORKBOOK_DIR_NAME};
+                git config --global --add safe.directory ${WORKBOOK_DIR};  # Issue with ownership retrieval
+                cd ${HOME};
+            fi
+
+            echo "Workbook is cloned in ${WORKBOOK_DIR}"
+
+            if [ ! -d "${HOME}/workbook" ]; then
+                echo "workbook symboliclink is not set yet.";
+                echo "Creating a symbolic link...";
+                cd ${HOME};
+                ln -s ${WORKBOOK_DIR} workbook;
+            fi
+
+      </details>
+
+#### Before Leave
+- [ ] Students should zip the workbook (excluding too large files)
+  ```bash
+  cd  # At home, where the soft link to the local repository exists
+  zip -r dmsc-school-workbook.zip workbook/
+  ```
 
 ## Hardware Requirement
 
+> This is the hardware spec we used for summer school 2025.
+
 | Platform | Memory | Cores | Number of Instances |
 | -------- | ------ | ----- | ------------------- |
-| [VISA](visa.ess.eu) | 16 GB | 4 | 20 students + 1~3 teachers |
+| [VISA](visa.ess.eu) | 32 GB | 8 | 20 students + 1~3 teachers |
 
 ## Student Accounts
 
